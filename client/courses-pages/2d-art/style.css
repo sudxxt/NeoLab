@@ -1,0 +1,193 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #000000;
+    color: #d6cadd;
+  }
+
+  .container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  header {
+    background-color: #000000; 
+  }
+  
+  header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header nav a {
+    margin-left: 80px;
+    margin-bottom: 1.5%;
+    text-decoration: none;
+    color: mediumpurple;
+    font-weight: 600;
+    font-size: 20px;
+  }
+  
+  header nav .nav-str:hover {
+    color: #705486;
+    text-decoration: underline;
+  }
+
+  header nav .backup-btn {
+    display: inline-block;
+    background-color: #AA76D5;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+  
+  }
+  header nav .backup-btn:hover {
+  background-color: #765492;
+  }
+
+ .container {
+   display: flex;
+ }
+
+.course-info {
+  text-align: center;
+  border: 5px solid #796878;
+}
+
+.img {
+  margin: 0 0 0 5%;
+}
+
+ .info-text {
+  max-width: 555px;
+  font-size: 18px;
+  padding: 0 0 0 3%;
+ }
+
+ .info-text h1 {
+  color: #997a8d;
+ }
+
+ .info-text h3 {
+   color: #896c99;
+ }
+
+ .about {
+  max-width: 150%;
+ }
+
+ .about h3 {
+  text-align: center;
+  color: #d39ed3;
+ }
+
+ .about li {
+  color: #AA76D5;
+  font-weight: 500;
+ }
+
+ .about b {
+  color: #f4bbff;
+ }
+
+ .about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 100px;
+  margin: 5% 0 0 0;
+  }
+ .about-card {
+  padding: 10px;
+  background-color: #3a2a3f;
+  border: 3px solid #df00ff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .course-purchase {
+    max-width: 150%;
+  }
+
+.course-purchase .purchase-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 100px;
+    margin: 5% 0 0 0;
+    }
+.purchase-grid .purchase-card {
+    padding: 10px;
+    background-color: #3a2a3f;
+    border: 3px solid #df00ff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    }
+  .backup form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: left;
+      border: 7px groove #cb90cf;
+      border-radius: 5px;
+      }
+  .backup form input,
+  .backup form textarea {
+      margin-bottom: 10px;
+      padding: 10px;
+      border: 1px solid #e6e6fa;
+      border-radius: 2px;
+      font-size: 1rem;
+      }
+  .backup form button {
+       background-color: #b39eb5;
+        color: #000000;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 2px;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+  .backup form button:hover {
+      background-color: #c8a2c8;
+      }
+
+      footer {
+        background-color: #563c5c;
+          color: lavender;
+          padding: 1rem 0;
+          text-align: center;
+        }
+        footer .container a {
+          color: white;
+        }
+        
+        footer .container a:hover {
+          color: #cbb3d1;
+        }
+        footer p {
+          transform: translate(500px,-20px);
+        }
+        footer a {
+          transform: translate(380px,30px);
+        }
+
+  @media (max-width: 768px) {
+    .container {
+      width: 95%;
+    }
+    header .container {
+      flex-direction: column;
+      text-align: center;
+    }
+    header nav a {
+       margin: 10px 0;
+    }
+    }

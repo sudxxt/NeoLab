@@ -1,0 +1,107 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    background-image: url("/img/profile.gif");
+    color: #ffffff;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(192, 36, 235, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+#projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.projectCard {
+    width: 300px;
+    border: 1px solid #c918ff;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.projectCard a {
+  color: #cbb3d1;
+} 
+
+.projectCard a:hover {
+  color: #8c7190;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #ae2acf;
+}
+
+#skillList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#skillList li {
+    background-color: #8c7190;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#contactList a {
+    color: #cbb3d1;
+    text-decoration: none;
+}
+
+#contactList a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #000000;
+      color: lavender;
+      padding: 1rem 0;
+      text-align: center;
+    }
+    footer .container a {
+      color: white;
+    }
+    
+    footer .container a:hover {
+      color: #cbb3d1;
+    }
